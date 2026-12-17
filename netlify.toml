@@ -1,0 +1,5 @@
+# Static site: no build step is needed. These settings override the
+# build command ("make all") and publish directory ("public") set in the UI.
+[build]
+  command = "echo 'Static site - no build step required'"
+  publish = "."
