@@ -1,5 +1,11 @@
 # Static site: no build step is needed. These settings override the
-# build command ("make all") and publish directory ("public") set in the UI.
+# build command ("make all"), publish directory ("public") and functions
+# directory ("my_functions") set in the Netlify UI.
 [build]
   command = "echo 'Static site - no build step required'"
   publish = "."
+
+# The site has no serverless functions. Point the functions setting at the
+# Netlify default so the build no longer targets the missing "my_functions".
+[functions]
+  directory = "netlify/functions"
