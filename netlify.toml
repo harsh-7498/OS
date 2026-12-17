@@ -1,0 +1,5 @@
+# Static site: no compile step is needed. These settings override the
+# dashboard build settings (which previously ran `make all`).
+[build]
+  command = "echo 'Static site - no build step required'"
+  publish = "."
